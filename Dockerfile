@@ -1,7 +1,7 @@
 FROM ghcr.io/dockhippie/alpine:3.23@sha256:a95a9a4236d9d8ea9250ac367ab8d83b161493788c5e05394c74ac5c95320875 as build
 
 # renovate: datasource=github-releases depName=koalaman/shellcheck
-ENV SHELLCHECK_VERSION=0.11.0
+ENV SHELLCHECK_VERSION=0.12.0
 
 ARG TARGETARCH
 
